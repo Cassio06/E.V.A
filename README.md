@@ -1,34 +1,34 @@
 # E.V.A.
 
-**Entidade Virtual Adaptativa** é meu projeto de uma assistente pessoal **local-first**, com núcleo em Java, pensada para reunir informações da minha rotina, da revenda de hardware e do homelab.
+**Entidade Virtual Adaptativa** is my project for a **local-first personal assistant** with a Java core. It is designed to bring together information from my daily routine, hardware resale business, and homelab.
 
-**Fase atual — MARK 0 · Fundação.** O primeiro marco é colocar uma aplicação mínima em execução no homelab, com testes, integração contínua e uma imagem Docker.
+**Current phase — MARK 0 · Foundation.** The first milestone is to run a minimal application in my homelab, with tests, continuous integration, and a Docker image.
 
-## O que a E.V.A. deve fazer
+## What E.V.A. is designed to do
 
-A primeira versão de uso começa pela rotina: registrar hábitos, treinos, metas e check-ins. Depois, a proposta é integrar o Lote a Lote e o Proxmox para que a assistente reúna, em um resumo da manhã, informações que hoje consulto em lugares diferentes.
+The first usable release will focus on routine tracking: habits, workouts, goals, and check-ins. Later, I plan to integrate Lote a Lote and Proxmox so the assistant can combine information I currently look up in different places into one morning summary.
 
-Um resumo futuro poderia mostrar o foco de estudo do dia, um produto parado em estoque e um aviso de falha no backup da madrugada.
+A future summary could show the day's study focus, a product that has been sitting in stock, and an alert about an overnight backup failure.
 
-## Como a proposta funciona
+## How the proposed design works
 
-A interpretação em linguagem natural entra depois que o núcleo estiver pronto. O modelo propõe uma ação, e o núcleo Java valida os dados, aplica as regras de permissão e pede confirmação quando necessário. As decisões e os resultados ficam registrados para auditoria. A arquitetura também prevê comandos diretos e rotinas agendadas que funcionam sem o modelo.
+Natural-language interpretation comes after the core is ready. The model proposes an action. The Java core validates the data, checks permissions, and requests confirmation when needed. It records decisions and outcomes for auditing. The design also includes direct commands and scheduled routines that work without the model.
 
-Esse desenho é a base da minha proposta de TCC em Engenharia de Software. Quero avaliar se a separação entre interpretação e execução reduz ações indevidas sem bloquear pedidos legítimos com frequência.
+This design is the basis of my Software Engineering capstone proposal. I want to evaluate whether separating interpretation from execution reduces unauthorized actions while keeping legitimate requests usable.
 
-## Primeiras etapas
+## Roadmap
 
-| Etapa | Entrega planejada |
+| Phase | Planned deliverable |
 | --- | --- |
-| **MARK 0 · Fundação** | Aplicação mínima em Spring Boot, testes automatizados, build e imagem Docker no GitHub Actions, e execução no homelab. |
-| **MARK I · Rotina** | API em Java com autenticação e persistência em PostgreSQL para hábitos, treinos, metas e check-ins. |
-| **MARK II · Painel** | Interface web responsiva para consultar e atualizar a rotina pelo celular ou computador. |
-| **Etapas seguintes** | Integrações, resumos automáticos, ferramentas com autorização e auditoria, e interação em linguagem natural. |
+| **MARK 0 · Foundation** | Minimal Spring Boot application, automated tests, a build and Docker image in GitHub Actions, and deployment to the homelab. |
+| **MARK I · Routine** | Java API with authentication and PostgreSQL persistence for habits, workouts, goals, and check-ins. |
+| **MARK II · Dashboard** | Responsive web interface for viewing and updating routines on a phone or computer. |
+| **Later phases** | Integrations, automatic summaries, authorized and audited tools, and natural-language interaction. |
 
-## Histórico
+## History
 
-A fase original da E.V.A. foi um sistema de controle de estoque criado para estudar Java e persistência. Ela está em [eva-legado](https://github.com/Cassio06/eva-legado), com a [MARK II da fase de estoque](https://github.com/Cassio06/eva-legado/tree/eva/mark-ii) em sua própria branch.
+The original E.V.A. was an inventory system I built to study Java and persistence. It is available in [eva-legado](https://github.com/Cassio06/eva-legado). The [inventory project's MARK II](https://github.com/Cassio06/eva-legado/tree/eva/mark-ii) has its own branch.
 
-## Licença
+## License
 
 [MIT](LICENSE)
