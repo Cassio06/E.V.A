@@ -1,10 +1,10 @@
-# E.V.A.
+# E.V.A
 
 **Entidade Virtual Adaptativa** is my project for a **local-first personal assistant** with a Java core. It is designed to bring together information from my daily routine, hardware resale business, and homelab.
 
 **Current phase — MARK 0 · Foundation.** The first milestone is to run a minimal application in my homelab, with tests, continuous integration, and a Docker image.
 
-## What E.V.A. is designed to do
+## What E.V.A is designed to do
 
 The first usable release will focus on routine tracking: habits, workouts, goals, and check-ins. Later, I plan to integrate Lote a Lote and Proxmox so the assistant can combine information I currently look up in different places into one morning summary.
 
@@ -27,7 +27,7 @@ This design is the basis of my Software Engineering capstone proposal. I want to
 
 ## History
 
-The original E.V.A. was an inventory system I built to study Java and persistence. It is available in [eva-legado](https://github.com/Cassio06/eva-legado). The [inventory project's MARK II](https://github.com/Cassio06/eva-legado/tree/eva/mark-ii) has its own branch.
+The original E.V.A was an inventory system I built to study Java and persistence. It is available in [eva-legado](https://github.com/Cassio06/eva-legado). The [inventory project's MARK II](https://github.com/Cassio06/eva-legado/tree/eva/mark-ii) has its own branch.
 
 ## License
 
